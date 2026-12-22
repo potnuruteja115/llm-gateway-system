@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project Lab · B.Tech AI</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309554d'/%3E%3Cpath d='M8 21L16 7L24 21Z' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E"
+    />
+    <script src="/static/lab.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#gateway"
+          ><svg width="33" height="33" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#09554d" />
+            <path
+              d="M9 28L20 9L31 28H9ZM15 28L23 15"
+              stroke="#efffd5"
+              stroke-width="3"
+              stroke-linejoin="round"
+              fill="none"
+            /></svg
+          >Project Lab</a
+        >
+        <nav><a class="active" href="#gateway">LLM Gateway with Fallback Routing</a></nav>
+        <small id="environment" class="pill">Starting up</small>
+      </div>
+    </header>
+    <main class="wrap">
+      <p id="error" role="alert" hidden></p>
+      
+      <section id="gateway">
+        <div class="hero">
+          <p class="kicker">02 &nbsp; / &nbsp; LLM GATEWAY</p>
+          <h1>Route a model request</h1>
+          <p>Watch a streamed reply, repeat it to test the cache, or trigger a provider failure.</p>
+        </div>
+        <div class="grid">
+          <div class="stack">
+            <form class="card" id="chatForm">
+              <label for="prompt">Message</label
+              ><textarea required id="prompt" rows="3" maxlength="3000">
+How does fallback routing work?</textarea>
+              <div class="choices" data-target="prompt">
+                <button type="button">Explain RAG</button
+                ><button type="button">What is a token bucket?</button
+                ><button type="button">Compare cache and fallback</button>
+              </div>
+              <div class="controls">
+                <label
+                  >Route<select id="route">
+                    <option value="auto">Automatic</option>
+                    <option value="fast">Fast first</option>
+                    <option value="quality">Quality first</option>
+                  </select></label
+                >
+                <label id="failureLabel"
+                  >Failure test<select id="fault">
+                    <option value="none">None</option>
+                    <option value="primary">First provider down</option>
+                    <option value="timeout">First provider slow</option>
+                    <option value="all">All providers down</option>
+                  </select></label
+                >
+                <label id="teamLabel"
+                  >Demo team<select id="team">
+                    <option value="student-demo">Student</option>
+                    <option value="research-demo">Research</option>
+                  </select></label
+                >
+                <label class="live" hidden
+                  >Team key<input
+                    autocomplete="off"
+                    id="key"
+                    type="password"
+                    placeholder="Server team key"
+                /></label>
+              </div>
+              <div class="actions">
+                <label class="check"
+                  ><input id="cache" type="checkbox" checked /> Cache identical requests</label
+                ><button class="primary" type="submit">Send request <b>→</b></button>
+              </div>
+            </form>
+            <div class="card" aria-live="polite">
+              <div class="line">
+                <h2>Model response</h2>
+                <span id="provider" class="tag">Waiting</span>
+              </div>
+              <div id="reply" class="answer">The reply will appear here as it arrives.</div>
+              <p class="hint" id="routeNote"></p>
+            </div>
+          </div>
+          <aside class="stack">
+            <div class="card">
+              <h2>Daily token budget</h2>
+              <div id="usage" class="metric">—</div>
+              <progress value="0" max="1" id="meter"></progress>
+              <p class="hint">
+                Estimates reset at midnight UTC. Cache hits use a rate credit and zero additional
+                tokens.
+              </p>
+            </div>
+            <div class="card">
+              <div class="line">
+                <h2>Recent requests</h2>
+                <button id="refresh" class="link">Refresh</button>
+              </div>
+              <div id="traces"></div>
+              <a href="/metrics" class="smalllink" target="_blank" rel="noopener"
+                >Prometheus metrics</a
+              >
+            </div>
+          </aside>
+        </div>
+      </section>
+      
+      <footer>
+        <span>B.Tech AI projects &nbsp; / &nbsp; Provider responses are simulated by default.</span
+        ><a href="/docs" target="_blank" rel="noopener">API explorer</a>
+      </footer>
+    </main>
+  </body>
+</html>

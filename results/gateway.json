@@ -1,0 +1,371 @@
+{
+  "environment": "Linux / Python 3.12.16",
+  "method": "Loopback HTTP, two simulated providers, one warm-up, 12 batches of 5, cache disabled",
+  "n": 60,
+  "p50_ms": 97.31,
+  "p95_ms": 215.93,
+  "simulated_outages": 20,
+  "fallback_ok": 20,
+  "rows": [
+    {
+      "ms": 135.715,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 96.76,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 97.314,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 98.053,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 98.52,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 135.019,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.05,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.041,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.577,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.037,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 135.602,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.272,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.579,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 96.099,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.42,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 135.765,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.577,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.77,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.484,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.808,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 215.925,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 176.156,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 177.501,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 178.064,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 176.537,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 216.185,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 175.589,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 176.844,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 177.398,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 175.954,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 220.158,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 177.073,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 178.392,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 179.228,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 177.399,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 223.511,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 178.787,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 180.207,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 180.905,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 179.071,
+      "fault": "primary",
+      "provider": "atlas-demo",
+      "fallback": true
+    },
+    {
+      "ms": 135.677,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.726,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.246,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.931,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.231,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 135.941,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.488,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.913,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.65,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.835,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 135.914,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 93.728,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 96.083,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 96.714,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.996,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 142.099,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.107,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 95.604,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 96.33,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    },
+    {
+      "ms": 94.449,
+      "fault": "none",
+      "provider": "swift-demo",
+      "fallback": false
+    }
+  ]
+}
